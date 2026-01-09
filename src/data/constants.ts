@@ -149,9 +149,9 @@ export const experiences = [
     role: "Software Engineer",
     company: "Antier Solutions",
     companyLink: "https://antiersolutions.com",
-    date: "Jan 2017 - Current",
+    date: "Jan 2024 - Current",
     desc:
-      "Started as an intern at Antier Solutions, where I gained hands-on experience in Front-End Development and blockchain development. After 1.5 months of consistent performance and learning, I was offered a full-time position. Currently working as a full-time employee, I have developed a strong foundation in Web3 technologies, including wallet integration, smart contract interaction, and token transactions.",
+      "Started as an intern at Antier Solutions, where I gained hands-on experience in Front-End Development and blockchain development. After 5 months of consistent performance and learning, I was offered a full-time position. Currently working as a full-time employee, I have developed a strong foundation in Web3 technologies, including wallet integration, smart contract interaction, and token transactions.",
     skills: [
       "React.js",
       "JavaScript",
