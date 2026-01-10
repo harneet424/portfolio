@@ -13,7 +13,7 @@ export const Bio = {
     "Software Engineer with about 1 year of experience in Front-End development, specializing in Web3 technologies, wallet integration, and crypto payment gateways.",
   github: "https://github.com/harneet424",
   resume:
-    "",
+    "https://drive.google.com/file/d/1DFPjSS1Bi7FRUo6IKGliMqDETw28BS7l/view?usp=sharing",
   linkedin: "https://www.linkedin.com/in/harneet-singh-43b699286/",
   twitter: "",
   insta: "",
@@ -149,7 +149,7 @@ export const experiences = [
     role: "Software Engineer",
     company: "Antier Solutions",
     companyLink: "https://antiersolutions.com",
-    date: "Jan 2024 - Current",
+    date: "August 2024 - Current",
     desc:
       "Started as an intern at Antier Solutions, where I gained hands-on experience in Front-End Development and blockchain development. After 5 months of consistent performance and learning, I was offered a full-time position. Currently working as a full-time employee, I have developed a strong foundation in Web3 technologies, including wallet integration, smart contract interaction, and token transactions.",
     skills: [
@@ -172,7 +172,7 @@ export const education = [
     id: 0,
     img: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Khalsa_College_Amritsar_logo.png/200px-Khalsa_College_Amritsar_logo.png",
     school: "Khalsa College",
-    date: "Expected 2024",
+    date: "August 2021 - May 2024",
     grade: "",
     desc: "Completed professional training in MERN Stack (MongoDB, Express.js, React.js, Node.js) at Antier Solutions, focusing on full-stack web development.",
     degree: "Bachelor of Vocation (Software Development)",
@@ -182,10 +182,10 @@ export const education = [
 export const projects = [
   {
     id: 1,
-    title: "Triskel Payment Gateway",
-    date: "2023 - 2024",
+    title: "Eagle Payment Gateway",
+    date: "2024",
     description:
-      "Developed a crypto payment gateway with three roles: Admin, Merchant, and User. Admin adds merchants and manages all transactions. Merchants (vendors) generate crypto payment links for users and request withdrawals from Admin. Users complete purchases using crypto wallets like MetaMask or TronLink.",
+      "Developed a crypto payment gateway with three roles: Admin, Merchant, and User. Admin manages merchants and oversees all transactions. Merchants generate crypto payment links and request withdrawals from Admin. Users complete purchases using crypto wallets such as MetaMask and TronLink.",
     image: universal,
     tags: ["React.js", "JavaScript", "Ethers.js", "MetaMask", "TronLink", "Node.js", "MongoDB", "Redux"],
     category: "web app",
@@ -203,7 +203,7 @@ export const projects = [
   {
     id: 2,
     title: "Salute Payment Gateway",
-    date: "2023 - 2024",
+    date: "2024",
     description:
       "An advanced crypto payment gateway with support for Admin, Sub-Admin, Merchant, and Sub-Merchant roles. Admin can bulk transfer payouts to multiple merchants using a single CSV upload and transaction. Merchants have the ability to issue crypto refunds to users in case of overpayment. Enhanced security and wallet integrations using MetaMask and TronLink.",
     image: mahaveer,
@@ -222,13 +222,13 @@ export const projects = [
   },
   {
     id: 3,
-    title: "Qubetics Admin, Basta Pay, and Harbour",
-    date: "2023 - 2024",
+    title: "Qubetics Extension",
+    date: "2024",
     description:
-      "Worked on multiple admin panels across different platforms, including Qubetics Admin, Basta Pay, and Harbour. Each dashboard was tailored for managing platform-specific merchant data, transactions, and user activities. Contributed to building reusable components, implementing role-based access, and integrating real-time blockchain transaction tracking features.",
+      "Worked on a decentralized wallet browser extension for secure crypto asset management. Implemented wallet creation, transaction signing, and send/receive functionality. Integrated blockchain networks and enabled seamless dApp connectivity. Focused on security, performance, and smooth user experience using Web3 best practices.",
     image: cyber,
-    tags: ["React.js", "JavaScript", "Redux", "Ant Design", "Node.js", "MongoDB", "RESTful API"],
-    category: "web app",
+    tags: ["React.js", "JavaScript", "Web3", "MetaMask", "Ethers.js", "Blockchain", "Browser Extension"],
+    category: "browser extension",
     github: "",
     webapp: "",
     member: [
